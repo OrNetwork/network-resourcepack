@@ -110,5 +110,85 @@
         "stream": true
       }
     ]
+  },
+  "custom.rblx.dod.lms.default": {
+    "sounds": [
+      {
+        "name": "custom/dod_lms_eternity_v3",
+        "stream": true
+      }
+    ]
+  },
+  "custom.rblx.dod.lms.eternity_v3": {
+    "sounds": [
+      {
+        "name": "custom/dod_lms_eternity_v3",
+        "stream": true
+      }
+    ]
+  },
+  "custom.rblx.dod.lms.gamemodes.double_trouble": {
+    "sounds": [
+      {
+        "name": "custom/dod_lms_eternity_v1",
+        "stream": true
+      }
+    ]
+  },
+  "custom.rblx.dod.lms.eternity_v1": {
+    "sounds": [
+      {
+        "name": "custom/dod_lms_eternity_v1",
+        "stream": true
+      }
+    ]
+  },
+  "custom.rblx.dod.lms.careless_v2": {
+    "sounds": [
+      {
+        "name": "custom/dod_lms_careless_v2",
+        "stream": true
+      }
+    ]
+  },
+  "custom.rblx.dod.lms.everlasting": {
+    "sounds": [
+      {
+        "name": "custom/dod_lms_everlasting",
+        "stream": true
+      }
+    ]
+  },
+  "custom.rblx.dod.lms.mastery_lms": {
+    "sounds": [
+      {
+        "name": "custom/dod_lms_everlasting",
+        "stream": true
+      }
+    ]
+  },
+  "custom.rblx.dod.lms.fry_or_be_fried": {
+    "sounds": [
+      {
+        "name": "custom/dod_lms_fry_or_be_fried",
+        "stream": true
+      }
+    ]
+  },
+  "custom.rblx.dod.lms.gamemodes.frybomber_lms": {
+    "sounds": [
+      {
+        "name": "custom/dod_lms_fry_or_be_fried",
+        "stream": true
+      }
+    ]
+  },
+  "custom.rblx.dod.lms.one_bounce": {
+    "sounds": [
+      {
+        "name": "custom/dod_lms_one_bounce",
+        "stream": true
+      }
+    ]
   }
 }
