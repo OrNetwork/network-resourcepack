@@ -1,7 +1,9 @@
 {
   "pack": {
-    "description": "More sounds to hear! (V2)",
-    "min_format": 97,
-    "max_format": 97
+    "description": "OrSounds Version 3.1",
+    "pack_format": 15,
+    "supported_formats": [9, 97],
+    "min_format": 9,
+    "max_format": [97, 1]
   }
 }
