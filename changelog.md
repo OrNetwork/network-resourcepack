@@ -1,6 +1,0 @@
-# Test (H1)
-The quick brown fox...
-## Test2 (H2)
-jumps over...
-### Test3 (H3)
-the lazy dog.
