@@ -6,7 +6,7 @@ The source code/files of the resource pack applied all over the (Or)network.
 the changes in a log™
 
 ## Version 3.1
-A quick fix to version 3.0 where not all of the downloaded audio is accessible.
+Shrunk 3.0's unnecessarily large audio bitrate size from 500MB total to 81MB total.
 
 
 ## Version 3.0
