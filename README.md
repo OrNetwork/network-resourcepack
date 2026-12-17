@@ -5,6 +5,9 @@ The source code/files of the resource pack applied all over the (Or)network.
 # Changelog
 the changes in a log™
 
+## Version 3.2
+Fixed the sounds.json; it did not [sync / get up to date] with all of the audios.
+
 ## Version 3.1
 Shrunk 3.0's unnecessarily large audio bitrate size from 500MB total to 81MB total.
 
